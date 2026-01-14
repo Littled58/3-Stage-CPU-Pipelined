@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_simple_cpu_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_simple_cpu" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="4,910.001 ns"></ZoomEndTime>
+      <Cursor1Time time="0.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="96"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="17" />
+   <wvobject fp_name="/tb_simple_cpu/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/imem" type="array">
+      <obj_property name="ElementShortName">imem[0:31][15:0]</obj_property>
+      <obj_property name="ObjectShortName">imem[0:31][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/PC" type="array">
+      <obj_property name="ElementShortName">PC[4:0]</obj_property>
+      <obj_property name="ObjectShortName">PC[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/instr" type="array">
+      <obj_property name="ElementShortName">instr[15:0]</obj_property>
+      <obj_property name="ObjectShortName">instr[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/IF_EX_instr" type="array">
+      <obj_property name="ElementShortName">IF_EX_instr[15:0]</obj_property>
+      <obj_property name="ObjectShortName">IF_EX_instr[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/IF_EX_valid" type="logic">
+      <obj_property name="ElementShortName">IF_EX_valid</obj_property>
+      <obj_property name="ObjectShortName">IF_EX_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/EX_WB_rd" type="array">
+      <obj_property name="ElementShortName">EX_WB_rd[3:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_WB_rd[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/EX_WB_result" type="array">
+      <obj_property name="ElementShortName">EX_WB_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_WB_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/EX_WB_valid" type="logic">
+      <obj_property name="ElementShortName">EX_WB_valid</obj_property>
+      <obj_property name="ObjectShortName">EX_WB_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/rf_rdata1" type="array">
+      <obj_property name="ElementShortName">rf_rdata1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf_rdata1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/rf_rdata2" type="array">
+      <obj_property name="ElementShortName">rf_rdata2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf_rdata2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/alu_out" type="array">
+      <obj_property name="ElementShortName">alu_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/alu_rd" type="array">
+      <obj_property name="ElementShortName">alu_rd[3:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_rd[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_simple_cpu/cpu/NUM_INST" type="array">
+      <obj_property name="ElementShortName">NUM_INST[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_INST[31:0]</obj_property>
+   </wvobject>
+</wave_config>
